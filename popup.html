@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>谷歌访问助手</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <img src="icons/icon-48.png" alt="Logo" class="logo">
+            <h1>谷歌访问助手</h1>
+            <button id="themeToggle" class="theme-toggle" title="切换主题">🌙</button>
+        </header>
+
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="搜索 Google..." class="search-input">
+            <button id="searchBtn" class="search-btn">🔍</button>
+        </div>
+
+        <div class="services-grid">
+            <div class="service-card" data-url="https://www.google.com">
+                <span class="icon">🔍</span>
+                <span class="name">Google 搜索</span>
+            </div>
+            <div class="service-card" data-url="https://mail.google.com">
+                <span class="icon">📧</span>
+                <span class="name">Gmail</span>
+            </div>
+            <div class="service-card" data-url="https://www.youtube.com">
+                <span class="icon">▶️</span>
+                <span class="name">YouTube</span>
+            </div>
+            <div class="service-card" data-url="https://drive.google.com">
+                <span class="icon">📁</span>
+                <span class="name">Google Drive</span>
+            </div>
+            <div class="service-card" data-url="https://translate.google.com">
+                <span class="icon">🌐</span>
+                <span class="name">Google 翻译</span>
+            </div>
+            <div class="service-card" data-url="https://maps.google.com">
+                <span class="icon">🗺️</span>
+                <span class="name">Google Maps</span>
+            </div>
+            <div class="service-card" data-url="https://photos.google.com">
+                <span class="icon">📷</span>
+                <span class="name">Google Photos</span>
+            </div>
+            <div class="service-card" data-url="https://calendar.google.com">
+                <span class="icon">📅</span>
+                <span class="name">Google Calendar</span>
+            </div>
+            <div class="service-card" data-url="https://docs.google.com">
+                <span class="icon">📝</span>
+                <span class="name">Google Docs</span>
+            </div>
+            <div class="service-card" data-url="https://sheets.google.com">
+                <span class="icon">📊</span>
+                <span class="name">Google Sheets</span>
+            </div>
+            <div class="service-card" data-url="https://slides.google.com">
+                <span class="icon">📽️</span>
+                <span class="name">Google Slides</span>
+            </div>
+            <div class="service-card" data-url="https://scholar.google.com">
+                <span class="icon">🎓</span>
+                <span class="name">Google Scholar</span>
+            </div>
+        </div>
+
+        <div class="custom-links">
+            <h3>自定义链接</h3>
+            <div id="customLinksList" class="custom-links-list"></div>
+            <div class="add-link">
+                <input type="text" id="customName" placeholder="名称" class="custom-input">
+                <input type="text" id="customUrl" placeholder="URL" class="custom-input">
+                <button id="addCustomBtn" class="add-btn">+</button>
+            </div>
+        </div>
+
+        <footer class="footer">
+            <span>v1.0.0</span>
+            <a href="https://github.com/dingshuai2026/google-access-helper" target="_blank">GitHub</a>
+        </footer>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+</html>

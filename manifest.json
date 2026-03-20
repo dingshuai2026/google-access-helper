@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "谷歌访问助手",
+  "version": "1.0.0",
+  "description": "🌐 快速访问 Google 服务的浏览器扩展，支持一键直达常用 Google 服务",
+  "author": "dingshuai2026",
+  "permissions": [
+    "storage"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "48": "icons/icon-48.png",
+      "128": "icons/icon-128.png"
+    },
+    "default_title": "谷歌访问助手"
+  },
+  "icons": {
+    "16": "icons/icon-16.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["icons/*"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}
